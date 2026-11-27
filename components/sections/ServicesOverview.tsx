@@ -56,8 +56,9 @@ export function ServicesOverview() {
               <span className="text-brand-blue"> A world of possibility.</span>
             </h2>
             <p className="mt-5 max-w-xl text-base leading-8 text-gray-600">
-              AFFAN&apos;s mission connects sport with learning, personal
-              development and meaningful relationships.
+              AFFAN&apos;s Constitution calls for mentorship, career
+              transition, education, capacity-building and leadership
+              programmes for female athletes.
             </p>
           </div>
           <Link

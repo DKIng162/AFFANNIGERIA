@@ -11,7 +11,7 @@ export default function ImpactPage() {
       <PageHero
         title="Stories that move sport forward."
         subtitle="News and milestones shared by AFFAN, alongside the wider movement for girls and women in sport."
-        breadcrumb="Home / Impact & updates"
+        breadcrumb="Home / Stories & milestones"
       />
 
       <section className="bg-white py-16 sm:py-24">
@@ -92,9 +92,9 @@ export default function ImpactPage() {
                 Opportunity should continue long after the final whistle.
               </h3>
               <p className="mt-4 text-sm leading-7 text-gray-600">
-                AFFAN&apos;s mission connects sporting activities with
-                education, empowerment and mentorship. This site will share
-                verified stories and updates as they are made available.
+                AFFAN&apos;s Constitution sets out its vision, mission, roles
+                and objectives. This site shares verified stories and
+                milestones as they are made available.
               </p>
               <Link
                 href="/services"

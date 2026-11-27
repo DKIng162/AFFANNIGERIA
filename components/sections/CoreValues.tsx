@@ -6,26 +6,26 @@ import { motion } from "framer-motion";
 const principles = [
   {
     number: "01",
-    title: "Athlete-led",
-    text: "Experience earned in sport can become guidance, encouragement and a powerful example.",
+    title: "Excellence",
+    text: "AFFAN's Constitution calls for excellence in sport, leadership and service.",
     icon: Medal,
   },
   {
     number: "02",
-    title: "Girl-centred",
-    text: "Every girl deserves a chance to discover her strengths and imagine what comes next.",
+    title: "Respect and dignity",
+    text: "The Association commits to recognising athletes and upholding their dignity.",
     icon: HeartHandshake,
   },
   {
     number: "03",
-    title: "Growth-minded",
-    text: "Sport can build confidence, connection and skills that travel far beyond the playing field.",
+    title: "Integrity and ethical conduct",
+    text: "Accountability, transparency and ethical conduct guide the Association's work.",
     icon: Sparkles,
   },
   {
     number: "04",
-    title: "Community-powered",
-    text: "A strong circle of role models and allies helps make opportunity possible.",
+    title: "Service and commitment",
+    text: "AFFAN's values honour service, leadership, safeguarding and sisterhood.",
     icon: UsersRound,
   },
 ];
@@ -42,13 +42,13 @@ export function CoreValues() {
             </p>
             <h2 className="max-w-md font-display text-4xl font-bold leading-tight tracking-tight text-brand-dark sm:text-5xl">
               A legacy in sport.
-              <span className="text-brand-blue"> A future for her.</span>
+              <span className="text-brand-blue"> A stronger future.</span>
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-8 text-gray-600 md:justify-self-end">
-            The Association of Former Female Athletes of Nigeria exists to
-            channel the knowledge and experience of former athletes into
-            educating, empowering and mentoring young girls through sport.
+            AFFAN&apos;s Constitution sets out structured mentorship, career
+            transition, education, capacity-building and leadership programmes
+            for former, current and aspiring female athletes.
           </p>
         </div>
 

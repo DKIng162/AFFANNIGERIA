@@ -5,7 +5,7 @@ import { Logo } from "@/components/shared/Logo";
 const links = [
   { name: "About AFFAN", href: "/about" },
   { name: "Our focus", href: "/services" },
-  { name: "Impact & updates", href: "/projects" },
+  { name: "Stories & milestones", href: "/projects" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -16,8 +16,8 @@ export function Footer() {
         <div className="space-y-6">
           <Logo variant="white" />
           <p className="max-w-md text-sm leading-7 text-white/65">
-            Former female athletes, working to educate, empower and mentor the
-            next generation of girls through sport.
+            Former female athletes, working to advance sport through
+            mentorship, education, leadership and opportunity.
           </p>
           <a
             href="https://www.facebook.com/affannigeria/"

@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --brand-gold: #efc342;
-  --brand-yellow: #f7d96c;
-  --brand-dark: #14392e;
-  --brand-blue: #16724f;
-  --brand-red: #b83a3b;
-  --background: #fffdf8;
+  --brand-gold: #e8f542;
+  --brand-yellow: #f4f99b;
+  --brand-dark: #073d2d;
+  --brand-green: #008751;
+  --brand-blue: var(--brand-green);
+  --brand-red: #c9363b;
+  --background: #fffef4;
   --foreground: #18372d;
   --gray-900: #17362c;
   --gray-800: #28483d;
@@ -21,6 +22,7 @@
   --color-brand-gold: var(--brand-gold);
   --color-brand-yellow: var(--brand-yellow);
   --color-brand-dark: var(--brand-dark);
+  --color-brand-green: var(--brand-green);
   --color-brand-blue: var(--brand-blue);
   --color-brand-red: var(--brand-red);
   --color-gray-900: var(--gray-900);
@@ -61,17 +63,17 @@ body {
 .diagonal-stripes {
   background: repeating-linear-gradient(
     135deg,
-    rgba(239, 195, 66, 0.9),
-    rgba(239, 195, 66, 0.9) 8px,
-    rgba(22, 114, 79, 0.9) 8px,
-    rgba(22, 114, 79, 0.9) 16px
+    rgba(232, 245, 66, 0.9),
+    rgba(232, 245, 66, 0.9) 8px,
+    rgba(0, 135, 81, 0.9) 8px,
+    rgba(0, 135, 81, 0.9) 16px
   );
 }
 
 .brand-rings {
   background:
-    radial-gradient(circle at center, transparent 0 34%, rgba(239, 195, 66, .22) 34.2% 34.8%, transparent 35% 49%, rgba(184, 58, 59, .16) 49.2% 49.8%, transparent 50%),
-    radial-gradient(circle at center, rgba(22, 114, 79, .08), transparent 68%);
+    radial-gradient(circle at center, transparent 0 34%, rgba(232, 245, 66, .28) 34.2% 34.8%, transparent 35% 49%, rgba(201, 54, 59, .16) 49.2% 49.8%, transparent 50%),
+    radial-gradient(circle at center, rgba(0, 135, 81, .1), transparent 68%);
 }
 
 .glass-card {

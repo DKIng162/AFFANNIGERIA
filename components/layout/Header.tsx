@@ -11,7 +11,7 @@ const navigation = [
   { name: "Home", href: "/" },
   { name: "About AFFAN", href: "/about" },
   { name: "Our focus", href: "/services" },
-  { name: "Impact & updates", href: "/projects" },
+  { name: "Stories & milestones", href: "/projects" },
   { name: "Contact", href: "/contact" },
 ];
 

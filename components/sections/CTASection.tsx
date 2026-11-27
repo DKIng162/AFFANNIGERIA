@@ -16,8 +16,7 @@ export function CTASection() {
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-white/75">
             Connect with AFFAN to learn more about the association&apos;s work,
-            share an opportunity or explore how you can support girls through
-            sport.
+            share an opportunity or support its programmes for female athletes.
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">

@@ -34,15 +34,16 @@ export function WhyChooseUs() {
               Our mission
             </p>
             <p className="relative mt-5 font-display text-3xl font-bold leading-snug tracking-tight text-brand-dark sm:text-4xl">
-              Educate.
+              Support.
               <br />
-              Empower.
+              Develop.
               <br />
-              Mentor.
+              Lead.
             </p>
             <p className="relative mt-5 max-w-sm text-sm leading-7 text-gray-600">
-              We believe sport can open doors—and that young girls deserve
-              support as they decide where those doors lead.
+              AFFAN&apos;s Constitution commits to mentorship, career
+              transition, education, capacity-building and leadership for
+              female athletes.
             </p>
             <Link
               href="/about"

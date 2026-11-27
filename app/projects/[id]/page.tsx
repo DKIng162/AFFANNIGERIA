@@ -23,7 +23,7 @@ export default async function ImpactUpdatePage({
       <PageHero
         title={update.title}
         subtitle={update.summary}
-        breadcrumb={`Home / Impact & updates / ${update.category}`}
+        breadcrumb={`Home / Stories & milestones / ${update.category}`}
       />
 
       <article className="bg-white py-14 sm:py-20">
@@ -68,9 +68,9 @@ export default async function ImpactUpdatePage({
               About AFFAN
             </p>
             <p className="mt-4 text-sm leading-7 text-gray-600">
-              The Association of Former Female Athletes of Nigeria aims to
-              educate, empower and mentor young girls through sporting
-              activities.
+              AFFAN&apos;s Constitution sets out mentorship, career transition,
+              education, capacity-building and leadership programmes for
+              female athletes.
             </p>
             <Link
               href="/about"

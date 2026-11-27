@@ -16,7 +16,7 @@ const focusAreas = [
     icon: Medal,
     summary: "A starting line for confidence, connection and discovery.",
     description:
-      "Sporting activities are central to AFFAN's stated mission. They can give girls room to participate, learn new skills, build teamwork and experience the confidence that comes from trying.",
+      "AFFAN's Constitution calls for competitions and initiatives that increase women's and girls' participation in sport and advance athlete development.",
   },
   {
     id: "education",
@@ -25,7 +25,7 @@ const focusAreas = [
     icon: BookOpenCheck,
     summary: "Learning that travels with her, on and off the field.",
     description:
-      "AFFAN's mission puts educating young girls alongside sport. Supporting learning helps girls develop choices and imagine a future that is not limited to one role or one playing field.",
+      "The Constitution includes education, capacity-building and leadership programmes, alongside access to professional development, training, entrepreneurship and career transition.",
   },
   {
     id: "mentorship",
@@ -34,7 +34,7 @@ const focusAreas = [
     icon: HeartHandshake,
     summary: "Experience shared. Possibility made visible.",
     description:
-      "Former female athletes can offer perspective, encouragement and practical lessons. Mentorship makes those experiences available to girls as they navigate sport, school and their next steps.",
+      "AFFAN's mission includes structured mentorship for former, current and aspiring female athletes, and its roles include guidance for current and emerging athletes.",
   },
   {
     id: "empowerment",
@@ -43,7 +43,7 @@ const focusAreas = [
     icon: MicVocal,
     summary: "Helping girls recognise their strengths and use their voice.",
     description:
-      "Empowerment is part of AFFAN's stated aim: helping girls identify what they can do, grow their confidence and take an active role in shaping their own futures.",
+      "The Constitution calls for women's representation in sport governance and leadership, and for using sport to empower youth and strengthen communities.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function ServicesPage() {
     <>
       <PageHero
         title="Sport is the beginning, not the boundary."
-        subtitle="AFFAN's mission connects sporting activities with education, empowerment and mentorship for young girls."
+        subtitle="AFFAN's Constitution sets out programmes and objectives for former, current and aspiring female athletes, alongside wider goals for women, girls and communities through sport."
         breadcrumb="Home / Our focus"
       />
 

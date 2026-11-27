@@ -22,11 +22,11 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://affan.org.ng"),
   title: {
-    default: "AFFAN Nigeria | Sport, education and opportunity for girls",
+    default: "AFFAN Nigeria | Advancing female athletes through sport",
     template: "%s | AFFAN Nigeria",
   },
   description:
-    "The Association of Former Female Athletes of Nigeria (AFFAN) works to educate, empower and mentor young girls through sporting activities.",
+    "The Association of Former Female Athletes of Nigeria (AFFAN) advances female athletes through mentorship, career transition, education, capacity-building and leadership.",
   keywords: [
     "AFFAN Nigeria",
     "female athletes Nigeria",
@@ -39,15 +39,15 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: "https://affan.org.ng",
     siteName: "AFFAN Nigeria",
-    title: "AFFAN Nigeria | Sport, education and opportunity for girls",
+    title: "AFFAN Nigeria | Advancing female athletes through sport",
     description:
-      "Educating, empowering and mentoring young girls through sporting activities.",
+      "Advancing female athletes through mentorship, career transition, education, capacity-building and leadership.",
   },
   twitter: {
     card: "summary",
     title: "AFFAN Nigeria",
     description:
-      "Educating, empowering and mentoring young girls through sporting activities.",
+      "Advancing female athletes through mentorship, career transition, education, capacity-building and leadership.",
   },
   manifest: "/site.webmanifest",
   icons: {
