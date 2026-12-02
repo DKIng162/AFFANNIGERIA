@@ -12,20 +12,52 @@ export interface ImpactUpdate {
 
 export const impactUpdates: ImpactUpdate[] = [
   {
-    id: "netball-leadership-appointment",
-    title: "Celebrating women's leadership in Nigerian netball",
-    category: "Sport leadership",
-    date: "13 January 2026",
+    id: "athletes-in-community",
+    title: "Former athletes strengthening their communities",
+    category: "Community",
+    date: "AFFAN magazine",
     summary:
-      "AFFAN shared a congratulatory post following the appointment of Oluwatoyin Aluko as President of the Nigeria Netball Federation.",
-    image: "/images/affan-leadership.jpeg",
-    imageAlt: "Portrait of a woman in formal attire at an AFFAN leadership event",
+      "AFFAN brings former female athletes together around mentorship, participation and community development.",
+    image: "/images/magazine/magazine-page-17-02.png",
+    imageAlt: "AFFAN members gathered for a community programme",
     content: [
-      "On 13 January 2026, AFFAN shared a public post congratulating Oluwatoyin Aluko on her appointment as President of the Nigeria Netball Federation.",
-      "The announcement is a reminder of the importance of women being visible and influential throughout sport—as athletes, mentors and leaders.",
-      "This update is based on AFFAN's public Facebook post. For the original announcement and further context, visit the association's page.",
+      "The Association of Former Female Athletes of Nigeria creates spaces where former athletes can continue to contribute through sport.",
+      "Community gatherings connect experience with opportunity, helping women and girls build confidence, networks and lasting relationships.",
+      "This story is drawn from the AFFAN magazine publication.",
     ],
     sourceUrl:
-      "https://www.facebook.com/affannigeria/posts/pfbid02pQuqTT864XWnkrMcCcjp9PCChukHKerfyVBPuKyGE9AdJ1ayXnmF68i5cq7jWunrl",
+      "https://www.facebook.com/affannigeria/",
+  },
+  {
+    id: "sport-and-participation",
+    title: "Keeping women active, visible and connected",
+    category: "Sport participation",
+    date: "AFFAN magazine",
+    summary:
+      "Magazine moments highlighting participation, inclusion and the continuing influence of female athletes.",
+    image: "/images/magazine/magazine-page-17-03.png",
+    imageAlt: "AFFAN members celebrating together at an association event",
+    content: [
+      "Participation in sport builds health, confidence and stronger community ties.",
+      "AFFAN's programme work places former athletes at the centre of activities that inspire younger participants and celebrate women's achievements.",
+      "This story is drawn from the AFFAN magazine publication.",
+    ],
+    sourceUrl: "https://www.facebook.com/affannigeria/",
+  },
+  {
+    id: "women-in-sport",
+    title: "Women represented across sport and leadership",
+    category: "Leadership",
+    date: "AFFAN magazine",
+    summary:
+      "AFFAN celebrates women contributing to sport as athletes, organisers, mentors and leaders.",
+    image: "/images/magazine/magazine-page-47-02.png",
+    imageAlt: "AFFAN member speaking at a sports event",
+    content: [
+      "Women contribute to sport in every role: on the field, in administration, in mentoring and across community programmes.",
+      "The AFFAN magazine documents the association's commitment to visibility, representation and sustained leadership.",
+      "This story is drawn from the AFFAN magazine publication.",
+    ],
+    sourceUrl: "https://www.facebook.com/affannigeria/",
   },
 ];

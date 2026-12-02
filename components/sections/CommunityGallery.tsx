@@ -2,21 +2,21 @@ import Image from "next/image";
 
 const moments = [
   {
-    src: "/images/affan-athletes.jpeg",
-    alt: "Former athletes standing together in AFFAN shirts",
-    label: "Women leading in sport",
+    src: "/images/magazine/magazine-page-17-02.png",
+    alt: "AFFAN members gathered for a community programme",
+    label: "Community, sisterhood and sport",
     className: "md:col-span-2 md:row-span-2",
   },
   {
-    src: "/images/affan-sports-day.jpeg",
-    alt: "Sports equipment and AFFAN members at a community event",
-    label: "Making sport accessible",
+    src: "/images/magazine/magazine-page-17-03.png",
+    alt: "AFFAN members celebrating together at an association event",
+    label: "Former athletes moving forward",
     className: "",
   },
   {
-    src: "/images/affan-outreach.jpeg",
-    alt: "AFFAN members at a community gathering",
-    label: "Stronger together",
+    src: "/images/magazine/magazine-page-35-02.png",
+    alt: "Athlete participating in a sporting event",
+    label: "Women at every level",
     className: "",
   },
 ];

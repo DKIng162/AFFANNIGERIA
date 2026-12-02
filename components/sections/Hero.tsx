@@ -69,7 +69,7 @@ export function Hero() {
         >
           <div className="relative aspect-[0.94] overflow-hidden rounded-[2rem] bg-brand-dark shadow-2xl shadow-brand-dark/15 sm:rounded-[2.5rem]">
             <Image
-              src="/images/affan-community.jpeg"
+              src="/images/magazine/magazine-page-56-03.png"
               alt="AFFAN members gathered together outdoors in green"
               fill
               priority

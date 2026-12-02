@@ -32,8 +32,8 @@ export function FeaturedProjects() {
         <article className="overflow-hidden rounded-[2rem] bg-white text-brand-dark md:grid md:grid-cols-[.8fr_1.2fr]">
           <div className="relative min-h-64 md:min-h-full">
             <Image
-              src="/images/affan-leadership.jpeg"
-              alt="Portrait of a woman in formal attire at an AFFAN leadership event"
+              src="/images/magazine/magazine-page-47-02.png"
+              alt="AFFAN member speaking at a sports event"
               fill
               sizes="(max-width: 768px) 100vw, 320px"
               className="object-cover object-top"
@@ -49,17 +49,15 @@ export function FeaturedProjects() {
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-red">
                   AFFAN on Facebook
                 </p>
-                <p className="mt-1 text-xs text-gray-500">13 January 2026</p>
+                <p className="mt-1 text-xs text-gray-500">AFFAN magazine</p>
               </div>
             </div>
             <h3 className="mt-7 max-w-xl font-display text-2xl font-bold leading-snug sm:text-3xl">
-              Celebrating women&apos;s leadership in Nigerian netball
+              Women represented across sport and leadership
             </h3>
             <p className="mt-4 max-w-xl text-sm leading-7 text-gray-600">
-              AFFAN shared a congratulatory post following the appointment of
-              Oluwatoyin Aluko as President of the Nigeria Netball Federation.
-              The update is one example of the women shaping sport beyond the
-              court.
+              AFFAN brings former athletes together as mentors, organisers and
+              leaders, creating more visible pathways for girls and women in sport.
             </p>
             <a
               href={facebookPost}
