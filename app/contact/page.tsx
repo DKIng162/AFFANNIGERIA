@@ -24,6 +24,13 @@ const contacts = [
     icon: Phone,
   },
   {
+    title: "Vice President",
+    detail: "0803 491 5564",
+    href: "tel:+2348034915564",
+    action: "Call Victoria Uwagba",
+    icon: Phone,
+  },
+  {
     title: "Visit",
     detail: "Gudu district, off Oladipo Diya Road, Abuja, Nigeria",
     href: "https://www.google.com/maps/search/?api=1&query=Gudu+district+off+Oladipo+Diya+Road%2C+Abuja%2C+Nigeria",

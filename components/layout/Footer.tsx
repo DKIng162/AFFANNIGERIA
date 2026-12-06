@@ -67,6 +67,20 @@ export function Footer() {
             </li>
             <li>
               <a
+                href="tel:+2348034915564"
+                className="flex items-center gap-3 transition hover:text-white"
+              >
+                <Phone className="h-4 w-4 text-brand-gold" />
+                <span>
+                  0803 491 5564
+                  <span className="block text-xs text-white/50">
+                    Victoria Uwagba - Vice President
+                  </span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
                 href="mailto:affannigeria@gmail.com"
                 className="flex items-center gap-3 transition hover:text-white"
               >
